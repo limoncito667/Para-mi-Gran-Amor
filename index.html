@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para el amor de mi vida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="floaters" id="floaters" aria-hidden="true"></div>
+<button class="ladybug" id="ladybug" aria-label="Música" aria-pressed="false" title="Música">🐞</button>
+<div class="toast" id="toast" role="status"></div>
+
+<!-- 1. ENCABEZADO -->
+<header class="hero">
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <div class="moon" aria-hidden="true"></div>
+  <div class="castle" aria-hidden="true"></div>
+  <p class="hero__top">♥ Algo pequeño, para un amor inmenso ♥</p>
+  <h1 class="title">Para el amor<br>de mi vida <span class="beat">❤️</span></h1>
+  <a class="scroll-hint" href="#corazon">Desliza hacia abajo<span class="chev">⌄</span></a>
+</header>
+
+<main>
+  <!-- 2. CORAZÓN -->
+  <section class="section heart-section" id="corazon">
+    <svg id="pixelHeart" class="pixel-heart" viewBox="0 0 11 10" shape-rendering="crispEdges" role="img" aria-label="Corazón"></svg>
+    <h2 class="h2 reveal">♥ Mi corazón es tuyo ♥</h2>
+    <p class="lead reveal">ESTO ES PARA LA PERSONA QUE MAS AMO EN EL MUNDO.<br>Tú eres esa persona para mí Maria.</p>
+  </section>
+
+  <!-- 3. DEDICATORIA -->
+  <section class="section">
+    <article class="letter reveal">
+      <span class="bow" aria-hidden="true">🎀</span>
+      <h2 class="h2 h2--ink">♥ Unas palabras para ti ♥</h2>
+      <p id="letterText"></p>
+    </article>
+  </section>
+
+  <!-- 4. GALERÍA -->
+  <section class="section">
+    <h2 class="h2 reveal">♥ Nuestros recuerdos ♥</h2>
+    <div class="gallery" id="gallery"></div>
+    <p class="caption-line reveal">Cada fotografía guarda un pedacito de nuestra historia.</p>
+  </section>
+
+  <!-- 5. VIDEO -->
+  <section class="section">
+    <h2 class="h2 reveal">Un pequeño video para ti ♥</h2>
+    <div class="player reveal" id="player">
+      <video id="video" preload="metadata" playsinline></video>
+      <div class="player__empty" id="videoEmpty">Coloca tu video en la carpeta <b>media</b> y escribe su nombre en <b>script.js</b></div>
+      <button class="player__big" id="bigPlay" aria-label="Reproducir video">▶</button>
+      <div class="player__bar">
+        <button id="btnPlay" aria-label="Reproducir o pausar">▶</button>
+        <span id="time">0:00 / 0:00</span>
+        <input type="range" id="seek" min="0" max="100" value="0" step="0.1" aria-label="Progreso">
+        <button id="btnMute" aria-label="Silenciar">🔊</button>
+        <button id="btnFull" aria-label="Pantalla completa">⛶</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. CAJITA DE RECUERDOS -->
+  <section class="section">
+    <div class="box reveal">
+      <h2 class="h2 h2--ink">♥ 📖 Nuestra cajita de recuerdos ♥</h2>
+      <p>Fechas, momentos, anécdotas y todas esas pequeñas cosas que jamás quiero olvidar.</p>
+      <p class="quote">“Si pudiera volver a vivirlo todo, volvería a elegirte.”</p>
+      <ul class="memories" id="memories"></ul>
+    </div>
+  </section>
+
+  <!-- 7. DESPEDIDA -->
+  <section class="section end">
+    <h2 class="te-amo reveal">Te amo <span class="beat">❤️</span></h2>
+    <p class="lead reveal">Y esta pequeña página es solo una forma más de recordárte lo mucho que te amo.</p>
+    <button class="more-hearts" id="moreHearts">Toca aquí ♥</button>
+  </section>
+</main>
+
+<audio id="music" loop></audio>
+<script src="script.js"></script>
+</body>
+</html>
